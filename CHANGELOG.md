@@ -15,6 +15,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Tooling: 同梱する .NET / Windows Desktop / ASP.NET Core ランタイムを 10.0.15 に更新。
+
 ## [0.1.3] - 2026-11-13
 
 ### Added

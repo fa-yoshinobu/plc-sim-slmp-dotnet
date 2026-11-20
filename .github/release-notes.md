@@ -13,7 +13,7 @@ Requirements: Windows 10 or later (x64). The .NET runtime is included.
 - Add CI for pushes and pull requests, release content checks and a scheduled check for bundled runtime updates.
 
 ### Changed
-- Bundle .NET 10.0.14, including the Windows Desktop and ASP.NET Core runtimes.
+- Bundle .NET 10.0.15, including the Windows Desktop and ASP.NET Core runtimes.
 - Validate HTTP API Host and Origin headers. Non-loopback API listeners require an `api.token`; clients must send `Authorization: Bearer <token>`. Locally launched Python scripts receive the token automatically.
 - Limit UDP sessions to 1,024 entries and expire sessions after 10 minutes without requests. Expired or evicted sessions start with fresh authentication and monitor state.
 - Separate memory viewer formatting, editing, filtering and CSV output into independently tested components.
